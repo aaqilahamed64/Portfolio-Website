@@ -1,0 +1,461 @@
+
+/* =================================
+   AAQIL AHAMED - PORTFOLIO WEBSITE
+   FUTURISTIC ROBOTICS THEME
+================================= */
+
+
+/* 1. BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #07111f;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* 2. COLOUR SETTINGS */
+
+:root {
+    --blue: #00d9ff;
+    --dark: #07111f;
+    --card: #101f32;
+    --white: #ffffff;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+header {
+    background-color: #0b192a;
+    padding: 20px 8%;
+    border-bottom: 1px solid #19334a;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    color: white;
+}
+
+.logo span,
+h1 span,
+.section h2 span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+
+/* 4. HOME SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.intro,
+.section-label {
+    color: var(--blue);
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: var(--blue);
+    font-size: 23px;
+}
+
+.description {
+    color: #b4c4d5;
+    max-width: 500px;
+    margin: 20px 0 30px;
+}
+
+
+/* 5. BUTTON DESIGN */
+
+.btn {
+    display: inline-block;
+    background-color: var(--blue);
+    color: #07111f;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+
+/* 6. PROFILE PHOTO */
+
+.profile-box {
+    text-align: center;
+}
+
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid var(--blue);
+
+    box-shadow:
+        0 0 15px #00d9ff,
+        0 0 40px #00d9ff55;
+
+    transition: 0.4s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+    box-shadow:
+        0 0 25px #00d9ff,
+        0 0 60px #00d9ff88;
+}
+
+.profile-box p {
+    color: var(--blue);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+
+/* 7. GENERAL SECTIONS */
+
+.section {
+    padding: 80px 10%;
+    border-top: 1px solid #19334a;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.section > p:not(.section-label) {
+    color: #b4c4d5;
+    max-width: 750px;
+}
+
+
+/* 8. TECHNICAL SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background-color: var(--card);
+    padding: 25px;
+    border: 1px solid #193b53;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #00d9ff33;
+}
+
+
+/* 9. PROJECT SECTION */
+
+.project-card {
+    background-color: var(--card);
+    padding: 25px;
+    border: 1px solid #193b53;
+    border-radius: 10px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #b4c4d5;
+}
+
+
+/* 10. CONTACT SECTION */
+
+#contact .btn {
+    margin-top: 20px;
+}
+
+
+/* 11. FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #0b192a;
+    color: #b4c4d5;
+    border-top: 1px solid #19334a;
+}
+
+
+/* 12. MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .description {
+        margin: 20px auto 30px;
+    }
+
+    .profile-photo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+}
+
+
+/* 13. SMALL MOBILE SCREENS */
+
+@media (max-width: 400px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 13px;
+    }
+}
+
+
+
+/* Achievements Section */
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.achievement-card {
+    background: #101d2d;
+    border: 1px solid #123c50;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 20px #00d9ff33;
+}
+
+.achievement-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.achievement-card h3 {
+    color: white;
+    margin-top: 15px;
+}
+
+.achievement-card h4 {
+    color: #00d9ff;
+    margin-top: 10px;
+}
+
+.achievement-card p {
+    color: #b8c5d6;
+    margin-top: 8px;
+}
+
+.cash-prize {
+    color: #ffd700 !important;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Project Images */
+.project-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+/* Project Card Layout */
+.project-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+.project-details {
+    flex: 1;
+}
+
+.project-details h3 {
+    margin-bottom: 18px;
+}
+
+.project-details p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Project Image on Right */
+
+.project-image-box {
+    flex: 0 0 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.project-image-box img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+    border: 1px solid #00d9ff;
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .project-layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .project-image-box {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .project-image-box img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: contain;
+    }
+}
